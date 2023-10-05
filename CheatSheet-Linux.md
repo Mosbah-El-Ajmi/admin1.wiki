@@ -23,11 +23,11 @@
 - `chmod` : Modifie les permissions d'un fichier ou d'un répertoire.
 - `chown` : Change le propriétaire d'un fichier ou d'un répertoire.
 
-## Redirection et tubes
+## Redirection et pipe
 
 - `>` : Redirige la sortie vers un fichier (écrase le fichier).
 - `>>` : Redirige la sortie vers un fichier (ajoute au fichier).
-- `|` : Crée un tube pour rediriger la sortie d'une commande vers l'entrée d'une autre.
+- `|` : Crée un pipe pour rediriger la sortie d'une commande vers l'entrée d'une autre.
 
 ## Processus
 
@@ -41,7 +41,7 @@
 - `grep` : Recherche de motifs dans les fichiers.
 - `locate` : Recherche rapide de fichiers dans la base de données.
 
-## Gestion des paquets (selon la distribution)
+## Gestion des paquets 
 
 - `apt-get` : Gestionnaire de paquets pour les distributions basées sur Debian (Ubuntu).
 - `yum` : Gestionnaire de paquets pour les distributions basées sur Red Hat (CentOS).
